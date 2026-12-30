@@ -1,6 +1,6 @@
 ## Hii there, I'm Abigail ✮⋆˙
 about me:
-- I am a SWE undergrad student at carleton university (class of 2030) based in ottawa, ontario
+- I am a SWE undergrad student at carleton university (class of 2030) 
 
 - Currently designing and building a website/app that helps university students manage their course workload
 
