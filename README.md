@@ -4,7 +4,7 @@ about me:
 
 - Currently designing and building a website/app that helps university students manage their course workload
 
-- My current tech stack is python, C, html, and Java!
+- My current tech stack is python, C, html, aws and Java!
 
 Fun Facts: 
 - I am fluent in French and English
